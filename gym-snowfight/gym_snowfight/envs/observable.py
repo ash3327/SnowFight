@@ -1,7 +1,7 @@
 from abc import ABC, abstractmethod
 
-import gym
-from gym import spaces
+import gymnasium as gym
+from gymnasium import spaces
 
 
 class Observable(ABC):

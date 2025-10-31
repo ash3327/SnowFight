@@ -2,6 +2,9 @@ from setuptools import setup
 
 setup(
     name="gym_snowfight",
-    version="0.0.1",
-    install_requires=["gym==0.26.0", "pygame==2.1.0"],
+    version="0.0.2",
+    install_requires=[
+        "gymnasium==0.29.1",  # Use Gymnasium instead of the deprecated Gym
+        "pygame==2.6.1"
+    ],
 )

@@ -16,6 +16,10 @@
 <img src="https://github.com/ash3327/ash3327/assets/86100752/60f36fa1-d6fd-490b-b275-19bb1cbe9715" width=300 height=300/>
 <img src="https://github.com/ash3327/ash3327/assets/86100752/9ac9a3e3-8e36-436c-bbd9-48b80c06e2d6" width=400/>
 
+## Installation
+
+Refer to [README-DEV.md](README-DEV.md)
+
 ## Game Design
 - Survive a zombie apocalypse by controlling a snowball-throwing character.
 - Goal: Survive as long as possible while killing zombies.

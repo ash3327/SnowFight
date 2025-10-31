@@ -1,9 +1,9 @@
 
 import __init__
 
-import gym
-import gym_snowfight  # there may be problems during import. check __init__.py in this directory for more.
-from gym.utils import play
+import gymnasium as gym
+import gymnasium as gym_snowfight  # there may be problems during import. check __init__.py in this directory for more.
+from gymnasium.utils import play
 import pygame
 
 # this version is just to play the game in human-controlled mode

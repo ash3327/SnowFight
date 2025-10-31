@@ -1,8 +1,8 @@
 import collections
 
-import gym
+import gymnasium as gym
 import pygame.transform
-from gym import spaces
+from gymnasium import spaces
 import numpy as np
 from .blobs import *
 from .camera import *

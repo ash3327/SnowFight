@@ -1,7 +1,7 @@
 import math
 
-import gym
-from gym.spaces import Box
+import gymnasium as gym
+from gymnasium.spaces import Box
 import numpy as np
 from copy import copy
 from functools import reduce

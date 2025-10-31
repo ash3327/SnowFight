@@ -4,15 +4,16 @@ import keras.models
 
 import __init__
 
-import gym
-import gym_snowfight  # there may be problems during import. check __init__.py in this directory for more.
+import os
+import gymnasium as gym
+import gymnasium as gym_snowfight  # there may be problems during import. check __init__.py in this directory for more.
 from gym_snowfight.wrappers import RelativePosition, Compactify, CompactifyMore
 from cmdargs import args
 from output import Output
 
 import time
 
-import gym
+import gymnasium as gym
 import pygame
 
 import numpy as np
@@ -79,6 +80,7 @@ if file is None:
 
 output = Output(file, 'model', output_every_n=save_interval)  # does any output job.
 folder = output.dir
+os.makedirs(folder, exist_ok=True)
 
 # threading
 envs = [copy.deepcopy(env) for i in range(num_threads)]

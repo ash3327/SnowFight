@@ -1,0 +1,22 @@
+Model trained from loaded file: None
+Parameters: 	buffer size: 8192
+				* best capacity: 0
+				* gamma: 0.995, epsilon: 0.5 (decay = 0.99, min = 1e-07)
+				* lr: 0.0001 (decay = 1)
+Model: "sequential"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ reshape (Reshape)           (None, 49)                0         
+                                                                 
+ dense (Dense)               (None, 128)               6400      
+                                                                 
+ dense_1 (Dense)             (None, 128)               16512     
+                                                                 
+ dense_2 (Dense)             (None, 6)                 774       
+                                                                 
+=================================================================
+Total params: 23,686
+Trainable params: 23,686
+Non-trainable params: 0
+_________________________________________________________________

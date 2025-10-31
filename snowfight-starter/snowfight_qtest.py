@@ -2,8 +2,8 @@ import warnings
 
 import __init__
 
-import gym
-import gym_snowfight  # there may be problems during import. check __init__.py in this directory for more.
+import gymnasium as gym
+import gymnasium as gym_snowfight  # there may be problems during import. check __init__.py in this directory for more.
 from gym_snowfight.wrappers import RelativePosition, Compactify, CompactifyMore
 import pygame
 from cmdargs import args
@@ -12,7 +12,7 @@ from output import Output
 import time
 from collections import Counter
 
-import gym
+import gymnasium as gym
 import pygame
 import sys
 import os

@@ -3,8 +3,8 @@ from itertools import filterfalse
 
 import __init__
 
-import gym
-import gym_snowfight  # there may be problems during import. check __init__.py in this directory for more.
+import gymnasium as gym
+import gymnasium as gym_snowfight  # there may be problems during import. check __init__.py in this directory for more.
 from gym_snowfight.wrappers import RelativePosition, Compactify, CompactifyMore
 import pygame
 from cmdargs import args
